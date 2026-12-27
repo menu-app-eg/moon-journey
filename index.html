@@ -124,7 +124,7 @@ input[type=password]:focus{
 }
 .planet span{font-size:clamp(15px,4.4vw,18px);font-weight:700;color:rgba(255,255,255,.95);text-shadow:0 1px 5px rgba(0,0,0,.5)}
 .planet:active{transform:scale(.94)}
-.planet-wrap.done .planet{opacity:.42;filter:saturate(.55)}
+.planet-wrap.done .planet{opacity:.5;filter:saturate(.6)}
 .planet-wrap.next::after{
   content:'';position:absolute;inset:-13px;border-radius:50%;
   border:1.5px solid rgba(255,255,255,.55);
@@ -570,6 +570,7 @@ input[type=password]:focus{
   }
 
   function showFinal(){
+    sky.classList.remove('on');
     finalLayer.classList.add('on');
     save();
     setTimeout(function(){ restartBtn.focus({ preventScroll: true }); }, 500);
